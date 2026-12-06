@@ -1,0 +1,27 @@
+{
+  "estv386-calidad-documental-v2": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python \"~/.gemini/config/scripts/validador_hook_estv386.py\"",
+        "timeout": 15
+      }
+    ]
+  },
+  "estv386-guardia-seguridad": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"~/.gemini/config/scripts/guardia_seguridad_estv386.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
